@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formulario de contato</title>
+</head>
+<body>
+    <h1>formulario de contato</h1>
+    <form>
+        
+        <label for="txtnome"> Nome: </label>
+        <input id="txtnome" type="text" required>
+        <br>
+        <label for="txtsobrenome"> Sobrenome: </label>
+        <input id="txtsobrenome" type="text" required>
+
+        <label for = "txtemail"> email:</label>
+        <input id = "txtemail" type = "email" required> 
+        <br>
+
+        <label for="estadoCivil">estadoCivil</label>    
+        <select id="estadoCivil" name="estadoCivil" required>
+            <option value="">Selecione</option>
+            <option value="solteiro">Solteiro</option>
+            <option value="casado">Casado</option>
+            <option value="divorciado">Divorciado</option>
+            <option value="viuvo">Viúvo</option>
+            </select>
+
+        <label for ="datanascimento"> Data de Nascimento: </label>
+        <input
+        type="data"
+        id="dataNascimento"
+        name="dataNascimento"
+        required
+         />
+
+
+        <label for="txttelefone"> Telefone: </label>
+        <input id="txttelefone" type="tel" required>
+
+        <label for="txtsenha"> Senha: </label>
+        <input id="txtsenha" type="senha" required>
+        <br>
+
+        <label for = "txtConfirmarSenha" > Confirmar senha: </label>
+        <input id = "txtConfirmarSenha" type = "senha" required>   
+        <br>
+    </form>
+
+</body>
+</html>
